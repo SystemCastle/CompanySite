@@ -324,13 +324,13 @@ export default function FooterV3() {
                             © {new Date().getFullYear()} System Castle. All rights reserved.
                         </p>
                         <div className="flex items-center gap-6 text-xs text-white/20">
-                            <Link href="#" className="hover:text-white/40 transition-colors">
+                            <Link href="/privacy" className="hover:text-white/40 transition-colors">
                                 Privacy Policy
                             </Link>
-                            <Link href="#" className="hover:text-white/40 transition-colors">
+                            <Link href="/terms" className="hover:text-white/40 transition-colors">
                                 Terms of Service
                             </Link>
-                            <Link href="#" className="hover:text-white/40 transition-colors">
+                            <Link href="/privacy#cookies" className="hover:text-white/40 transition-colors">
                                 Cookies
                             </Link>
                             <span className="flex items-center gap-1">
